@@ -108,3 +108,9 @@
 **Skills usadas/modificadas:** reglas-seguridad, modularidad-archivos, registrar-avance.
 **Próximos pasos:** Revisar el resto de rutas públicas con el mismo criterio visual antes de producción; queda pendiente el aviso independiente del favicon duplicado de Next.
 **Archivos modificados:** C:\dev\proyectos\modularesgm\src\app\globals.css; C:\dev\proyectos\modularesgm\src\components\store\product-card.tsx; C:\dev\proyectos\modularesgm\src\components\home\contact\contact-section.tsx.
+## [2026-11-30] - Modulares GM - Codex
+**Qué se hizo:** Se corrigió el componente de pasos de afiliados: los números decorativos ahora quedan fuera del flujo del texto, con espacio reservado, recorte controlado y opacidad visible en claro y oscuro.
+**Resultado:** SEO audit correcto: 31 URLs, 0 errores y 0 avisos. Se publicó en `main` junto con la corrección de contraste anterior.
+**Skills usadas/modificadas:** reglas-seguridad, modularidad-archivos, registrar-avance.
+**Próximos pasos:** Validar la página de afiliados en producción después del despliegue.
+**Archivos modificados:** C:\dev\proyectos\modularesgm\src\app\(public)\afiliados\page.tsx.

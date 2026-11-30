@@ -1,5 +1,7 @@
 # Traspaso entre agentes
 
+- 2026-11-30 · Codex · Corregidos los números decorativos 1/2/3 de `/afiliados`: ya no se montan sobre las letras y tienen contraste visible en claro/oscuro · Commit `7fe36b4` publicado en `main`; SEO 31/0/0.
+
 - 2026-11-30 · Codex · Corregida la causa del modo claro roto: tarjetas de productos en bandas oscuras ahora usan superficie oscura opaca y el encabezado de contacto usa texto claro; verificado visualmente en claro/oscuro · tsc correcto y SEO fresco 31/0/0.
 - 2026-11-30 · Codex · Pendiente: revisar rutas públicas restantes con el mismo criterio y resolver el aviso independiente del favicon duplicado; no publicar sin validar producción.
 
