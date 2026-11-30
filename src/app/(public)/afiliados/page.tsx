@@ -184,9 +184,9 @@ export default function AffiliatesLandingPage() {
 
         <ScrollRevealGroup staggerMs={100} className="grid gap-6 md:grid-cols-3">
           {AFFILIATE_STEPS.map((s, i) => (
-            <div key={s.title} className="relative rounded-3xl border border-stone-200 dark:border-stone-800 bg-card p-8 shadow-sm transition-all hover:shadow-xl hover:border-amber-500/30 hover:-translate-y-1 h-full flex flex-col justify-between">
-              <div>
-                <span className="absolute right-6 top-4 font-headline text-6xl font-bold text-primary/10 select-none" aria-hidden>{i + 1}</span>
+            <div key={s.title} className="relative overflow-hidden rounded-3xl border border-stone-200 dark:border-stone-800 bg-card p-8 shadow-sm transition-all hover:shadow-xl hover:border-amber-500/30 hover:-translate-y-1 h-full flex flex-col justify-between">
+              <div className="relative z-10 pr-10">
+                <span className="pointer-events-none absolute -right-1 -top-5 font-headline text-7xl font-bold leading-none text-primary/30 dark:text-primary/25 select-none" aria-hidden>{i + 1}</span>
                 <h3 className="mb-3 font-headline text-xl font-bold text-foreground">{s.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{s.text}</p>
               </div>
