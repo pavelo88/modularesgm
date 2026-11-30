@@ -135,7 +135,7 @@ function CatalogProductCard({
         }
       }}
       className={cn(
-        "group relative w-full sm:w-[320px] md:w-[340px] shrink-0 rounded-3xl border border-border/70 bg-card/85 backdrop-blur-md overflow-hidden cursor-pointer transition-all duration-300",
+        "catalog-product-card group relative w-full sm:w-[320px] md:w-[340px] shrink-0 rounded-3xl border border-border/70 bg-card backdrop-blur-md overflow-hidden cursor-pointer transition-all duration-300",
         "hover:border-primary/60 hover:shadow-[0_20px_45px_rgba(0,0,0,0.12)] dark:hover:shadow-[0_20px_45px_rgba(0,0,0,0.45)] hover:-translate-y-2 active:scale-[0.98] select-none flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-primary/40"
       )}
     >

@@ -1,5 +1,11 @@
 # Traspaso entre agentes
 
+- 2026-11-30 · Codex · Corregida la causa del modo claro roto: tarjetas de productos en bandas oscuras ahora usan superficie oscura opaca y el encabezado de contacto usa texto claro; verificado visualmente en claro/oscuro · tsc correcto y SEO fresco 31/0/0.
+- 2026-11-30 · Codex · Pendiente: revisar rutas públicas restantes con el mismo criterio y resolver el aviso independiente del favicon duplicado; no publicar sin validar producción.
+
+- 2026-11-29 · Codex · Añadida regla visual de contraste claro/oscuro en AGENTS.md y blindadas las tarjetas de catálogo con `.catalog-product-card`; tsc y build correctos (27/27) · Pendiente: verificación visual nueva en ambos temas y SEO audit fresco con dev estable.
+- 2026-11-29 · Codex · Pauta aún no lista para publicar: confirmar Ads `3411962066`, relación GA4-Ads, conversiones reales, landing específica y promesas comerciales/legal antes de invertir · No publicar campañas sin autorización explícita de Pablo.
+
 - 2026-11-27 · Antigravity · Despliegue de Imagen de Marca 3D Oficial y Solución Integral de OpenGraph / WhatsApp:
   1) **Imagen de Marca Oficial 3D de Modulares GM (`public/og-image.jpg`, `src/app/opengraph-image.jpg`):**
      - Sustituida la fotografía genérica de cocina por el diseño corporativo 3D de lujo proporcionado por Pablo: logotipo volumétrico 3D "GM" en acabados oro y verde azulado con mobiliario bar iluminado integrado, texto "MODULARES GM", "DISEÑO • FABRICACIÓN • ACABADOS" y sello dorado "18 AÑOS de experiencia".

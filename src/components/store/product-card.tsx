@@ -94,7 +94,7 @@ export function ProductCard({ product }: { product: Product }) {
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         className={cn(
-          "group relative flex flex-col h-full rounded-3xl border border-border/50 bg-card/60 backdrop-blur-md overflow-hidden transition-all duration-500",
+          "store-product-card group relative flex flex-col h-full rounded-3xl border border-border/50 bg-card/60 backdrop-blur-md overflow-hidden transition-all duration-500",
           "hover:border-primary/50 hover:shadow-[0_20px_50px_rgba(0,0,0,0.15)] dark:hover:shadow-[0_20px_50px_rgba(0,0,0,0.4)] hover:-translate-y-1.5",
           isOutOfStock && "opacity-60"
         )}

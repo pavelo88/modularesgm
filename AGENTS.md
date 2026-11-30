@@ -27,6 +27,11 @@ Para auditar producción: `npm run seo-audit`.
 - Sin enlaces internos rotos ni páginas huérfanas.
 
 ## Convenciones
+
+### Regla visual obligatoria de contraste
+
+No usar colores de texto claros sobre fondos claros ni colores de texto oscuros sobre fondos oscuros. Si una superficie es oscura, el texto principal y los grises deben ser claros; si una superficie es clara, el texto principal y los grises deben ser oscuros. Todo componente nuevo o modificado debe revisarse en modo claro y oscuro, especialmente tarjetas, formularios, badges y estados con transparencia.
+
 - Commits en español, estilo `tipo(ámbito): resumen`.
 - No mezclar en un commit cambios ajenos a la tarea (revisa `git status` antes de `git add`).
 - Documentación de cambios grandes en `docs/NN_Titulo.md` (siguiente número libre).

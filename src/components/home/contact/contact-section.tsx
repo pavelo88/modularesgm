@@ -23,19 +23,19 @@ export function ContactSection({ siteContent }: { siteContent: SiteContent }) {
             </span>
           </div>
 
-          <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-stone-950 dark:text-white mb-3 leading-[1.15]">
+          <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white mb-3 leading-[1.15]">
             {siteContent.formTitle || 'Hablemos de su Próximo Espacio'}
           </h2>
 
-          <p className="text-sm sm:text-base text-stone-800 dark:text-stone-200 font-normal leading-relaxed max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-stone-200 font-normal leading-relaxed max-w-2xl mx-auto">
             {siteContent.formSubtitle ||
               'De la concepción planimétrica a la instalación milimétrica de cuarzos y mobiliario modular. Permítanos materializar su visión.'}
           </p>
 
           {/* Regla arquitectónica con detalles de precisión */}
-          <div className="mt-5 flex items-center justify-center gap-3 text-stone-400 dark:text-stone-600">
+          <div className="mt-5 flex items-center justify-center gap-3 text-stone-400">
             <span className="h-px w-16 bg-current" />
-            <span className="text-[10px] uppercase tracking-widest font-mono font-bold text-stone-700 dark:text-stone-300">
+            <span className="text-[10px] uppercase tracking-widest font-mono font-bold text-stone-300">
               01 // CONSULTA TÉCNICA
             </span>
             <span className="h-px w-16 bg-current" />

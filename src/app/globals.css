@@ -164,6 +164,35 @@
 }
 
 @layer utilities {
+  /* Regla de contraste: texto claro solo vive sobre superficies oscuras y texto oscuro sobre papel claro. */
+  .catalog-product-card {
+    background-color: hsl(var(--card));
+    color: hsl(var(--card-foreground));
+  }
+
+  .catalog-product-card .text-muted-foreground {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .dark .catalog-product-card {
+    background-color: hsl(224 20% 7.8%);
+    color: #f7f9fc;
+  }
+
+  /* Estas secciones son oscuras en ambos temas; sus tarjetas no pueden heredar
+     la tarjeta blanca del modo claro ni quedar como gris translúcido. */
+  .art-section-deep .catalog-product-card,
+  .art-section-deep .store-product-card {
+    background-color: #0f1218;
+    color: #f7f9fc;
+    border-color: rgb(255 255 255 / 0.12);
+  }
+
+  .art-section-deep .catalog-product-card .text-muted-foreground,
+  .art-section-deep .store-product-card .text-muted-foreground {
+    color: #c8cdd5;
+  }
+
   /* Sistema editorial transversal: no depende del modo del sistema. */
   .art-section-deep {
     color: hsl(var(--foreground));

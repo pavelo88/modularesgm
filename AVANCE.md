@@ -96,3 +96,15 @@
 **Resultado:** Verificado en localhost en claro y oscuro: hero home/corporativo, grilla de líneas especializadas, formulario de contacto y footer. TypeScript y SEO audit pasaron: 31 URLs, 0 errores y 0 avisos. No se publicó a producción.
 **Pendiente:** Sigue separado el conflicto existente entre `public/favicon.ico` y `src/app/favicon.ico`, que provoca el indicador “1 Issue” de Next durante desarrollo.
 **Archivos modificados:** C:\dev\proyectos\modularesgm\src\app\globals.css; C:\dev\proyectos\modularesgm\src\components\corporate\corporate-hero.tsx; C:\dev\proyectos\modularesgm\src\components\corporate\corporate-sectors-grid.tsx; C:\dev\proyectos\modularesgm\src\components\corporate\sector-page-template.tsx; C:\dev\proyectos\modularesgm\src\components\home\hero-slider\hero-slider.tsx; C:\dev\proyectos\modularesgm\src\components\home\storefront-sections.tsx.
+## [2026-11-29] - Modulares GM - Codex
+**Qué se hizo:** Se añadió una regla obligatoria de contraste al AGENTS.md y se blindaron las tarjetas del catálogo con una superficie semántica que mantiene texto oscuro sobre claro y texto claro sobre oscuro.
+**Resultado:** `npx tsc --noEmit` y `npm run build` correctos (27/27 rutas). El SEO audit no pudo leer el servidor en el primer intento; el reporte existente conserva 31 URLs, 0 errores y 0 avisos, por lo que falta una corrida nueva con el dev server estable.
+**Skills usadas/modificadas:** reglas-seguridad, modularidad-archivos, registrar-avance.
+**Próximos pasos:** Verificar visualmente catálogo en claro/oscuro y resolver los bloqueos de pauta: confirmar cuenta Ads `3411962066`, relación GA4-Ads, prueba real de `generate_lead`/`whatsapp_click`, landing de campaña y validación operativa/legal de promesas.
+**Archivos modificados:** C:\dev\proyectos\modularesgm\AGENTS.md; C:\dev\proyectos\modularesgm\src\app\globals.css; C:\dev\proyectos\modularesgm\src\components\catalog\catalogo-explorer.tsx.
+## [2026-11-30] - Modulares GM - Codex
+**Qué se hizo:** Se corrigió la causa real del contraste roto: las tarjetas de productos de la home no tenían la protección aplicada al catálogo y heredaban una superficie clara translúcida dentro de una banda oscura; además, el encabezado de contacto usaba texto oscuro explícito en una sección oscura.
+**Resultado:** Tarjetas oscuras y legibles en la banda oscura, encabezado de contacto blanco y verificación visual en localhost en modo claro y oscuro. `npx tsc --noEmit` correcto; SEO audit fresco: 31 URLs, 0 errores y 0 avisos.
+**Skills usadas/modificadas:** reglas-seguridad, modularidad-archivos, registrar-avance.
+**Próximos pasos:** Revisar el resto de rutas públicas con el mismo criterio visual antes de producción; queda pendiente el aviso independiente del favicon duplicado de Next.
+**Archivos modificados:** C:\dev\proyectos\modularesgm\src\app\globals.css; C:\dev\proyectos\modularesgm\src\components\store\product-card.tsx; C:\dev\proyectos\modularesgm\src\components\home\contact\contact-section.tsx.
